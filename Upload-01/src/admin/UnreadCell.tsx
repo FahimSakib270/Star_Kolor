@@ -1,0 +1,1 @@
+export default function UnreadCell({cellData}:{cellData?:boolean}){return <span style={{display:'inline-block',border:'1px solid currentColor',borderRadius:20,padding:'3px 10px',fontSize:12,fontWeight:cellData?700:400}}>{cellData?'● Unread':'Read'}</span>}
